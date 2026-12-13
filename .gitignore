@@ -1,0 +1,6 @@
+source-*.png
+photo.*
+preview_*.html
+__pycache__/
+*.py[cod]
+.env
