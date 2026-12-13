@@ -4,13 +4,17 @@
      (copy, tiers and projects live in the CONTENT block at the top of that file;
       activity.svg is refreshed daily by .github/workflows/update-profile-art.yml) -->
 
-<img src="./hero.svg" width="860" alt="Haileamlak Gashaw — Full-Stack Developer · Backend & Applied AI. Halftone portrait with an Amharic greeting, ሰላም." /><br>
+<img src="./hero.svg" width="860" alt="Haileamlak Gashaw — Full-Stack Developer · Backend & Applied AI. Halftone portrait with an Amharic greeting, ሰላም." />
+
+<br>
 
 <img
   src="https://komarev.com/ghpvc/?username=Hailion&label=PROFILE+VIEWS&color=f2b705&style=flat-square"
   alt="GitHub profile views"
 />
 
+<br>
+<br>
 
 <img src="./stats.svg" width="760" alt="MSc in Artificial Intelligence at AASTU (in progress) · BSc in Computer Science at Samara University, CGPA 3.95 of 4.00 · National Exit Examination 87%" />
 
@@ -21,8 +25,8 @@
 <img src="./sec-who.svg" width="760" alt="01 — Who I am" />
 
 <p>
-I build backend systems and applied AI solutions, with an interest in reliable software,<br>
-offline-first intelligence, and technology addressing real-world challenges.
+I build full-stack applications with a focus on backend systems and applied AI,<br>
+with an interest in reliable software, offline-first intelligence, and technology addressing real-world challenges.
 </p>
 
 <p>

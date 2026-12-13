@@ -188,7 +188,7 @@ def halftone(gray, mask, x0, y0, w, h, spacing=6.3, bands=16):
 #  CONTENT -- edit here, then rebuild. Nothing below this block hard-codes copy.
 # ===========================================================================
 CW = 760                                  # content column width (hero is wider)
-ROLE = "BACKEND ENGINEER  ×  APPLIED AI"  # "×" is a separator, not a claim of two equal specialties
+ROLE = ("FULL-STACK DEVELOPER", "BACKEND & APPLIED AI")  # line 1 = what I am, line 2 = where I focus
 TAGLINE = ("Reliable backends and offline-first AI", "for real-world problems in Ethiopia.")
 
 CREDENTIALS = [  # (big, line 1, line 2, colour)
@@ -232,7 +232,7 @@ PROJECTS = [  # (file, number, title, description, colour, tags, icon)
      "Computer Science exit examination preparation platform.",
      GREEN, ["Education", "CS", "Exam prep"], "cap"),
 ]
-SECTIONS = [("who", "01", "Who I am", "Backend engineer, applied AI"),
+SECTIONS = [("who", "01", "Who I am", "Full-stack, with a backend & AI focus"),
             ("build", "02", "How I build", "Two areas of work"),
             ("stack", "03", "The stack", "Grouped by how I use it"),
             ("activity", "04", "Activity", "Public contributions"),
@@ -252,7 +252,8 @@ def build_hero():
     nm = "Haileamlak"
     size = min(76, maxw / POP_B.width(nm, 1.0))
     y1 = 214
-    label = T(POP_M, ROLE, 14, tx, 134, GOLD, tracking=0.16)
+    label = (T(POP_M, ROLE[0], 14, tx, 122, GOLD, tracking=0.16) +
+             T(POP_M, ROLE[1], 14, tx, 144, CREAM, tracking=0.16))
     line1 = T(POP_B, nm, size, tx - 2, y1, CREAM)
     line2 = T(POP_B, "Gashaw", size, tx - 2, y1 + size * 0.98, "none", extra=f'stroke="{GOLD}" stroke-width="1.6" stroke-linejoin="round"')
     ty = y1 + size * 0.98 + 50
