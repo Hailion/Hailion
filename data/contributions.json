@@ -1,13 +1,13 @@
 {
   "username": "Hailion",
-  "generated_at": "2026-12-26T08:00:17Z",
+  "generated_at": "2026-12-27T08:01:35Z",
   "range": {
-    "start": "2025-12-21",
-    "end": "2026-12-26"
+    "start": "2025-12-28",
+    "end": "2026-12-27"
   },
-  "total_contributions": 323,
-  "active_days": 47,
-  "avg_per_active_day": 6.9,
+  "total_contributions": 327,
+  "active_days": 46,
+  "avg_per_active_day": 7.1,
   "current_streak": {
     "length": 29,
     "start": "2026-11-28",
@@ -25,7 +25,7 @@
   "monthly": [
     {
       "month": "2025-12",
-      "total": 12
+      "total": 11
     },
     {
       "month": "2026-01",
@@ -73,38 +73,10 @@
     },
     {
       "month": "2026-12",
-      "total": 249
+      "total": 254
     }
   ],
   "days": [
-    {
-      "date": "2025-12-21",
-      "count": 0
-    },
-    {
-      "date": "2025-12-22",
-      "count": 0
-    },
-    {
-      "date": "2025-12-23",
-      "count": 0
-    },
-    {
-      "date": "2025-12-24",
-      "count": 1
-    },
-    {
-      "date": "2025-12-25",
-      "count": 0
-    },
-    {
-      "date": "2025-12-26",
-      "count": 0
-    },
-    {
-      "date": "2025-12-27",
-      "count": 0
-    },
     {
       "date": "2025-12-28",
       "count": 7
@@ -1559,7 +1531,11 @@
     },
     {
       "date": "2026-12-26",
-      "count": 3
+      "count": 8
+    },
+    {
+      "date": "2026-12-27",
+      "count": 0
     }
   ]
 }
